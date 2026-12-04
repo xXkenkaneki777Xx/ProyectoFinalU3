@@ -280,6 +280,17 @@ input[type="number"]::-webkit-inner-spin-button:active {
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
+/* Listas desplegables y su scrollbar */
+select {
+    color-scheme: dark;
+    scrollbar-color: var(--activo) var(--encabezado);
+}
+
+select option {
+    background-color: var(--encabezado);
+    color: var(--texto);
+}
+
 /* Encabezado */
 .encabezado {
     width: 100%;
