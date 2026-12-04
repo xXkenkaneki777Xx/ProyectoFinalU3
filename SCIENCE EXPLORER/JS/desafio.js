@@ -126,6 +126,7 @@ function mostrarResultadosQuiz() {
     resumen.classList.remove("oculto");
 
     const h3 = document.createElement("h3");
+    h3.className = "titulo-amarillo";
     h3.textContent = "Resultado: " + puntaje + " / 100 puntos (" + porcentaje + "%)";
 
     const pRango = document.createElement("p");

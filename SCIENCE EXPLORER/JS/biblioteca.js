@@ -95,7 +95,7 @@ function renderizarDescubrimientos(lista) {
     for (let i = 0; i < lista.length; i++) {
         const d = lista[i];
         const card = document.createElement("article");
-        card.className = "ficha";
+        card.className = "ficha panel";
 
         const img = document.createElement("img");
         img.className = "ficha-imagen";
@@ -106,7 +106,7 @@ function renderizarDescubrimientos(lista) {
         cuerpo.className = "ficha-cuerpo";
 
         const titulo = document.createElement("h3");
-        titulo.className = "ficha-titulo";
+        titulo.className = "ficha-titulo titulo-amarillo";
         titulo.textContent = d.titulo;
 
         const ul = document.createElement("ul");
@@ -169,6 +169,7 @@ function abrirDetalleDescubrimiento(id) {
 
     const h3 = document.createElement("h3");
     h3.id = "modalTitulo";
+    h3.className = "titulo-amarillo";
     h3.textContent = d.titulo + " (" + d.anio + ")";
 
     const dl = document.createElement("dl");
@@ -302,7 +303,7 @@ function renderizarCientificos(lista) {
     for (let i = 0; i < lista.length; i++) {
         const c = lista[i];
         const card = document.createElement("article");
-        card.className = "cientifico-card";
+        card.className = "cientifico-card panel";
 
         const img = document.createElement("img");
         img.src = c.imagen;
@@ -312,6 +313,7 @@ function renderizarCientificos(lista) {
         info.className = "cientifico-info";
 
         const h3 = document.createElement("h3");
+        h3.className = "titulo-amarillo";
         h3.textContent = c.nombre;
 
         const pDisc = document.createElement("p");
@@ -364,6 +366,7 @@ function mostrarDetalleCientifico(id) {
     panel.classList.remove("oculto");
 
     const h3 = document.createElement("h3");
+    h3.className = "titulo-amarillo";
     h3.textContent = perfil.nombre + " (" + perfil.tipoPerfil + " - " + perfil.periodo + ")";
 
     const inst = document.createElement("p");
@@ -490,9 +493,10 @@ function renderizarCronologia(lista) {
         anioBox.textContent = String(h.anio);
 
         const contenido = document.createElement("div");
-        contenido.className = "timeline-content";
+        contenido.className = "timeline-content panel";
 
         const titulo = document.createElement("h3");
+        titulo.className = "titulo-amarillo";
         titulo.textContent = h.titulo;
 
         const meta = document.createElement("p");

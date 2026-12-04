@@ -99,9 +99,10 @@ function renderizarFavoritosBitacora() {
         if (!ficha) continue;
 
         const item = document.createElement("article");
-        item.className = "favorito";
+        item.className = "favorito bloque-claro";
 
         const titulo = document.createElement("h4");
+        titulo.className = "titulo-amarillo";
         titulo.textContent = ficha.id + " - " + ficha.titulo;
 
         const area = document.createElement("p");
@@ -259,9 +260,10 @@ function renderizarNotasBitacora() {
     for (let i = 0; i < ordenadas.length; i++) {
         const n = ordenadas[i];
         const card = document.createElement("article");
-        card.className = "nota";
+        card.className = "nota bloque-claro";
 
         const h4 = document.createElement("h4");
+        h4.className = "titulo-amarillo";
         h4.textContent = n.titulo;
 
         const cuerpo = document.createElement("p");
