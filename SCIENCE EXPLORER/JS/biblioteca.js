@@ -1,3 +1,6 @@
+let mostrarTodosDescubrimientos = false;
+let mostrarTodosCientificos = false;
+
 function obtenerNombreArea(codigo) {
     for (let i = 0; i < AREAS.length; i++) {
         if (AREAS[i].codigo === codigo) {
@@ -27,7 +30,11 @@ function inicializarSelectAreasBiblioteca() {
     }
 }
 
-function aplicarFiltrosBiblioteca() {
+function aplicarFiltrosBiblioteca(mantenerExpansion) {
+    if (!mantenerExpansion) {
+        mostrarTodosDescubrimientos = false;
+    }
+
     const texto = document.getElementById("buscarDescubrimiento").value.trim().toLowerCase();
     const area = document.getElementById("filtroAreaBib").value;
     const tipo = document.getElementById("filtroTipoBib").value;
@@ -70,11 +77,17 @@ function aplicarFiltrosBiblioteca() {
 }
 
 function limpiarFiltrosBiblioteca() {
+    mostrarTodosDescubrimientos = false;
     document.getElementById("buscarDescubrimiento").value = "";
     document.getElementById("filtroAreaBib").value = "TODAS";
     document.getElementById("filtroTipoBib").value = "TODOS";
     document.getElementById("ordenBiblioteca").value = "anioDesc";
-    aplicarFiltrosBiblioteca();
+    aplicarFiltrosBiblioteca(true);
+}
+
+function alternarMostrarTodosDescubrimientos() {
+    mostrarTodosDescubrimientos = !mostrarTodosDescubrimientos;
+    aplicarFiltrosBiblioteca(true);
 }
 
 function renderizarDescubrimientos(lista) {
@@ -82,18 +95,28 @@ function renderizarDescubrimientos(lista) {
     const contador = document.getElementById("contadorResultadosBib");
     const aviso = document.getElementById("avisoVacioBib");
 
-    contador.textContent = lista.length + " de " + DESCUBRIMIENTOS.length + " resultados";
     grid.innerHTML = "";
 
+    const contenedorBtnPrevio = document.getElementById("contenedorBtnTodosDescubrimientos");
+    if (contenedorBtnPrevio) {
+        contenedorBtnPrevio.remove();
+    }
+
     if (lista.length === 0) {
+        contador.textContent = "0 de " + DESCUBRIMIENTOS.length + " resultados";
         aviso.classList.remove("oculto");
         return;
     }
 
     aviso.classList.add("oculto");
 
-    for (let i = 0; i < lista.length; i++) {
-        const d = lista[i];
+    const limite = 4;
+    const visibles = mostrarTodosDescubrimientos ? lista : lista.slice(0, limite);
+
+    contador.textContent = "Mostrando " + visibles.length + " de " + lista.length + " resultados";
+
+    for (let i = 0; i < visibles.length; i++) {
+        const d = visibles[i];
         const card = document.createElement("article");
         card.className = "ficha panel";
 
@@ -151,6 +174,25 @@ function renderizarDescubrimientos(lista) {
         card.appendChild(img);
         card.appendChild(cuerpo);
         grid.appendChild(card);
+    }
+
+    if (lista.length > limite) {
+        const wrapBtn = document.createElement("div");
+        wrapBtn.id = "contenedorBtnTodosDescubrimientos";
+        wrapBtn.style.textAlign = "center";
+        wrapBtn.style.marginTop = "20px";
+
+        const btnTodos = document.createElement("button");
+        btnTodos.type = "button";
+        btnTodos.id = "btnMostrarTodosDescubrimientos";
+        btnTodos.className = "boton boton-principal";
+        btnTodos.textContent = mostrarTodosDescubrimientos
+            ? "Mostrar menos (" + limite + ")"
+            : "Mostrar todos (" + lista.length + ")";
+        btnTodos.onclick = alternarMostrarTodosDescubrimientos;
+
+        wrapBtn.appendChild(btnTodos);
+        grid.insertAdjacentElement("afterend", wrapBtn);
     }
 }
 
@@ -253,7 +295,11 @@ function inicializarSelectDisciplinas() {
     }
 }
 
-function filtrarCientificos() {
+function filtrarCientificos(mantenerExpansion) {
+    if (!mantenerExpansion) {
+        mostrarTodosCientificos = false;
+    }
+
     const texto = document.getElementById("buscarCientifico").value.trim().toLowerCase();
     const disc = document.getElementById("filtroDisciplinaCient").value;
 
@@ -273,15 +319,26 @@ function filtrarCientificos() {
 }
 
 function restablecerFiltrosCientificos() {
+    mostrarTodosCientificos = false;
     document.getElementById("buscarCientifico").value = "";
     document.getElementById("filtroDisciplinaCient").value = "TODAS";
-    filtrarCientificos();
+    filtrarCientificos(true);
+}
+
+function alternarMostrarTodosCientificos() {
+    mostrarTodosCientificos = !mostrarTodosCientificos;
+    filtrarCientificos(true);
 }
 
 function renderizarCientificos(lista) {
     const grid = document.getElementById("gridCientificos");
     const aviso = document.getElementById("avisoVacioCient");
     grid.innerHTML = "";
+
+    const contenedorBtnPrevio = document.getElementById("contenedorBtnTodosCientificos");
+    if (contenedorBtnPrevio) {
+        contenedorBtnPrevio.remove();
+    }
 
     if (lista.length === 0) {
         aviso.innerHTML = "";
@@ -300,8 +357,11 @@ function renderizarCientificos(lista) {
 
     aviso.classList.add("oculto");
 
-    for (let i = 0; i < lista.length; i++) {
-        const c = lista[i];
+    const limite = 4;
+    const visibles = mostrarTodosCientificos ? lista : lista.slice(0, limite);
+
+    for (let i = 0; i < visibles.length; i++) {
+        const c = visibles[i];
         const card = document.createElement("article");
         card.className = "cientifico-card panel";
 
@@ -348,6 +408,25 @@ function renderizarCientificos(lista) {
         card.appendChild(img);
         card.appendChild(info);
         grid.appendChild(card);
+    }
+
+    if (lista.length > limite) {
+        const wrapBtn = document.createElement("div");
+        wrapBtn.id = "contenedorBtnTodosCientificos";
+        wrapBtn.style.textAlign = "center";
+        wrapBtn.style.marginTop = "20px";
+
+        const btnTodos = document.createElement("button");
+        btnTodos.type = "button";
+        btnTodos.id = "btnMostrarTodosCientificos";
+        btnTodos.className = "boton boton-principal";
+        btnTodos.textContent = mostrarTodosCientificos
+            ? "Mostrar menos (" + limite + ")"
+            : "Mostrar todos (" + lista.length + ")";
+        btnTodos.onclick = alternarMostrarTodosCientificos;
+
+        wrapBtn.appendChild(btnTodos);
+        grid.insertAdjacentElement("afterend", wrapBtn);
     }
 }
 

@@ -24,7 +24,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "Alan Turing propuso una cinta dividida en celdas y una cabeza lectora/escritora gobernada por reglas de estado. Este dispositivo formal demostró que una máquina sencilla puede simular cualquier cálculo bien definido si dispone de tiempo y memoria suficientes. Aunque nació como un resultado de lógica matemática, su estructura influyó directamente en el diseño de arquitecturas de programas almacenados.",
         impacto: "Permitió analizar los límites teóricos de la computación, fundamentar lenguajes de programación y establecer el marco conceptual de la informática moderna.",
         estadoMadurez: "HISTÓRICO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img2.jpg",
         fuenteTitulo: "Stanford Encyclopedia of Philosophy - Alan Turing",
         fuenteURL: "https://plato.stanford.edu/entries/turing/",
         fechaConsulta: "2026-11-23",
@@ -43,7 +43,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "El informe sobre la EDVAC formalizó una organización compuesta por unidad aritmético-lógica, unidad de control, memoria, entrada y salida. Al codificar las instrucciones como datos binarios en memoria, un mismo equipo podía ejecutar distintos algoritmos sin recablearse. Este principio estructuró gran parte de los sistemas de cómputo de propósito general.",
         impacto: "Aceleró el desarrollo de software, compiladores y sistemas operativos al separar la lógica del programa del cableado físico.",
         estadoMadurez: "HISTÓRICO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img3.png",
         fuenteTitulo: "IEEE Computer Society - First Draft of a Report on the EDVAC",
         fuenteURL: "https://www.computer.org/",
         fechaConsulta: "2026-11-23",
@@ -62,7 +62,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "El mecanismo de atención escalada por producto punto permite que cada posición de una secuencia pondere directamente a otras posiciones relevantes. Al prescindir de pasos recurrentes obligatorios, el entrenamiento se paraleliza mejor en aceleradores gráficos. Su desempeño impulsó avances en traducción automática, resumen de texto y análisis de secuencias.",
         impacto: "Transformó el procesamiento de lenguaje natural y se adaptó a visión por computadora, audio y modelado científico de secuencias.",
         estadoMadurez: "IMPLEMENTADO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img4.webp",
         fuenteTitulo: "Attention Is All You Need (NeurIPS 2017)",
         fuenteURL: "https://proceedings.neurips.cc/",
         fechaConsulta: "2026-11-23",
@@ -81,7 +81,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "Richard Hamming diseñó combinaciones de bits de verificación colocados en posiciones potencia de dos para identificar el índice exacto de un bit alterado. Con un costo controlado de redundancia, el receptor puede detectar errores de un bit y corregirlos automáticamente. Esta idea fundó la teoría moderna de códigos correctores.",
         impacto: "Mejoró la fiabilidad de memorias ECC, enlaces de telecomunicaciones, almacenamiento y comunicaciones espaciales.",
         estadoMadurez: "HISTÓRICO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img5.jpg",
         fuenteTitulo: "Bell System Technical Journal - Error Detecting and Error Correcting Codes",
         fuenteURL: "https://ieeexplore.ieee.org/",
         fechaConsulta: "2026-11-23",
@@ -100,7 +100,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "La verificación formal modela el sistema como un conjunto de estados y transiciones y comprueba matemáticamente si cumple especificaciones de seguridad o ausencia de interbloqueos. Se emplea en microprocesadores, controladores y protocolos críticos para reducir defectos antes de desplegar.",
         impacto: "Eleva la confiabilidad de circuitos integrados y sistemas críticos donde un fallo tiene alto costo operativo.",
         estadoMadurez: "IMPLEMENTADO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img6.jpg",
         fuenteTitulo: "ACM Computing Surveys - Formal Verification",
         fuenteURL: "https://dl.acm.org/",
         fechaConsulta: "2026-11-23",
@@ -119,7 +119,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "El algoritmo mantiene distancias estimadas y selecciona iterativamente el nodo no visitado con menor distancia acumulada, actualizando los vecinos mediante relajación de aristas. Cuando todos los pesos son no negativos, garantiza la ruta mínima al finalizar.",
         impacto: "Es base de protocolos de enrutamiento en redes, planificación logística y sistemas de navegación cartográfica.",
         estadoMadurez: "HISTÓRICO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img7.jpg",
         fuenteTitulo: "Numerische Mathematik - A Note on Two Problems in Connexion with Graphs",
         fuenteURL: "https://link.springer.com/",
         fechaConsulta: "2026-11-23",
@@ -138,7 +138,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "Los modelos entrenados con conjuntos etiquetados de imágenes médicas identifican patrones visuales asociados a ciertos hallazgos y generan mapas de atención o alertas de priorización. En la práctica clínica actúan como herramienta de apoyo bajo supervisión médica y normativa regulatoria.",
         impacto: "Ayuda a agilizar flujos de triaje y estandarizar mediciones cuantitativas en centros hospitalarios.",
         estadoMadurez: "REGULADO_SEGÚN_USO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img8.webp",
         fuenteTitulo: "FDA - Artificial Intelligence and Machine Learning in Software as a Medical Device",
         fuenteURL: "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-and-machine-learning-aiml-enabled-medical-devices",
         fechaConsulta: "2026-11-23",
@@ -157,7 +157,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "Estos sistemas integran frecuencias cardíacas, presión arterial, saturación de oxígeno y resultados analíticos continuos para calcular puntuaciones de riesgo en ventanas temporales. Su utilidad depende de calibrarse a la población hospitalaria y evitar fatiga de alarmas.",
         impacto: "Facilita evaluaciones tempranas por parte del equipo médico en entornos de monitoreo continuo.",
         estadoMadurez: "PROTOTIPO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img9.jpg",
         fuenteTitulo: "NIH / PubMed Central - Clinical Early Warning Systems",
         fuenteURL: "https://pmc.ncbi.nlm.nih.gov/",
         fechaConsulta: "2026-11-23",
@@ -176,7 +176,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "Combinando información evolutiva de alineamientos de secuencias y arquitecturas de atención espacial, los modelos infieren distancias y ángulos entre residuos. Esto acelera hipótesis estructurales en investigación biomédica y diseño molecular.",
         impacto: "Ha reducido tiempos en la exploración de estructuras proteicas para investigación biológica y farmacéutica.",
         estadoMadurez: "IMPLEMENTADO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img10.jpg",
         fuenteTitulo: "Nature / PubMed - Protein Structure Prediction Advances",
         fuenteURL: "https://pubmed.ncbi.nlm.nih.gov/",
         fechaConsulta: "2026-11-23",
@@ -195,7 +195,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "Mediante formatos estandarizados de intercambio de datos y plataformas de teleconsulta, los equipos de salud acceden a información estructurada con control de permisos. Esto apoya el seguimiento ambulatorio y la coordinación entre niveles de atención.",
         impacto: "Mejora la trazabilidad de la información clínica y amplía el acceso a orientaciones médicas a distancia.",
         estadoMadurez: "IMPLEMENTADO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img11.jpg",
         fuenteTitulo: "World Health Organization - Digital Health",
         fuenteURL: "https://www.who.int/health-topics/digital-health",
         fechaConsulta: "2026-11-23",
@@ -214,7 +214,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "La fusión sensorial combina nubes de puntos de LiDAR, detecciones de radar y visión computacional para estimar posición, carriles y objetos cercanos. Luego un planificador genera trayectorias y comandos de control en entornos controlados o de prueba.",
         impacto: "Impulsó la ingeniería de percepción, localización y planificación de rutas en vehículos de prueba.",
         estadoMadurez: "PROTOTIPO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img12.jpg",
         fuenteTitulo: "NIST - Autonomous Systems and Robotics Measurement",
         fuenteURL: "https://www.nist.gov/",
         fechaConsulta: "2026-11-23",
@@ -233,7 +233,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "El sistema estima continuamente la distancia y velocidad relativa respecto a vehículos o peatones delante. Si el riesgo supera un umbral calculado, emite alertas y activa frenos de forma asistida como apoyo a la conducción humana.",
         impacto: "Ha contribuido a reducir la gravedad de ciertos choques por alcance en vehículos equipados con estos sistemas.",
         estadoMadurez: "IMPLEMENTADO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img13.jpg",
         fuenteTitulo: "NHTSA - Driver Assistance Technologies",
         fuenteURL: "https://www.nhtsa.gov/",
         fechaConsulta: "2026-11-23",
@@ -252,7 +252,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "La odometría inercial-visual rastrea características del entorno entre cuadros de cámara y las fusiona con acelerómetros y giroscopios. Esto permite mantener estabilidad y sortear obstáculos en misiones de inspección o mapeo.",
         impacto: "Amplía el uso de vehículos aéreos no tripulados en inspección de infraestructura, agricultura y cartografía.",
         estadoMadurez: "PROTOTIPO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img14.jpg",
         fuenteTitulo: "IEEE Transactions on Robotics - Visual-Inertial Navigation",
         fuenteURL: "https://ieeexplore.ieee.org/",
         fechaConsulta: "2026-11-23",
@@ -271,7 +271,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "SLAM modela conjuntamente la pose del robot y las posiciones de puntos de referencia o celdas del entorno mediante estimación probabilística o optimización de grafos. Al detectar lugares ya visitados (cierre de lazo), corrige derivas acumuladas.",
         impacto: "Es un pilar de la robótica móvil terrestre, aérea y submarina en entornos sin mapas previos.",
         estadoMadurez: "IMPLEMENTADO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img15.jpg",
         fuenteTitulo: "IEEE Robotics & Automation Magazine - Simultaneous Localization and Mapping",
         fuenteURL: "https://ieeexplore.ieee.org/",
         fechaConsulta: "2026-11-23",
@@ -290,7 +290,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "Mediante sensores articulares de torque, estimación de corriente en motores y control de impedancia, el robot detecta resistencias inesperadas y detiene o cede el movimiento. Su despliegue sigue evaluaciones de riesgo específicas de cada estación de trabajo.",
         impacto: "Facilitó tareas repetitivas de ensamble, inspección y manipulación ligera en líneas flexibles.",
         estadoMadurez: "REGULADO_SEGÚN_USO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img16.webp",
         fuenteTitulo: "ISO / NIST - Collaborative Robot Safety Standards",
         fuenteURL: "https://www.nist.gov/",
         fechaConsulta: "2026-11-23",
@@ -309,7 +309,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "Un sistema central asigna tareas a múltiples robots móviles evitando colisiones y congestiones en pasillos mediante planificación de rutas. Los robots trasladan unidades de carga hacia estaciones donde se completan los procesos.",
         impacto: "Ha optimizado tiempos de traslado interno y organización en centros logísticos de gran escala.",
         estadoMadurez: "IMPLEMENTADO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img17.jpg",
         fuenteTitulo: "IEEE Spectrum - Warehouse Robotics",
         fuenteURL: "https://spectrum.ieee.org/",
         fechaConsulta: "2026-11-23",
@@ -328,7 +328,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "Sensores, medidores inteligentes y sistemas de gestión monitorean tensiones y cargas en distintos nodos para detectar anomalías y balancear flujos. Esto ayuda a reducir pérdidas técnicas y responder a picos de demanda.",
         impacto: "Mejora la estabilidad operativa de redes modernas y facilita la integración de generación distribuida.",
         estadoMadurez: "IMPLEMENTADO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img18.webp",
         fuenteTitulo: "NIST - Smart Grid Framework",
         fuenteURL: "https://www.nist.gov/",
         fechaConsulta: "2026-11-23",
@@ -347,7 +347,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "Los controladores recogen conteos y ocupaciones vehiculares en accesos cercanos y modifican fases o duraciones dentro de márgenes seguros. Así se busca disminuir detenciones innecesarias y tiempos de espera en corredores urbanos.",
         impacto: "Apoya la gestión del tránsito en ciudades con alta densidad vehicular y transporte público.",
         estadoMadurez: "IMPLEMENTADO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img19.jpg",
         fuenteTitulo: "U.S. Department of Transportation - Adaptive Traffic Signal Control",
         fuenteURL: "https://www.transportation.gov/",
         fechaConsulta: "2026-11-23",
@@ -366,7 +366,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "Algoritmos de procesamiento de señales y clasificación filtran variabilidad estelar y ruido instrumental para localizar candidatos a tránsito. Posteriormente los astrónomos validan las señales mediante observaciones complementarias y análisis físicos.",
         impacto: "Ha permitido catalogar miles de exoplanetas confirmados y candidatos, ampliando el estudio de sistemas planetarios.",
         estadoMadurez: "IMPLEMENTADO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img20.png",
         fuenteTitulo: "NASA Exoplanet Archive",
         fuenteURL: "https://exoplanetarchive.ipac.caltech.edu/",
         fechaConsulta: "2026-11-23",
@@ -385,7 +385,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "Radiotelescopios distribuidos en distintos continentes registraron señales sincronizadas con relojes atómicos y se correlacionaron posteriormente mediante técnicas de interferometría. La reconstrucción mostró el anillo brillante alrededor de la sombra central.",
         impacto: "Permitió contrastar predicciones de la relatividad general en campos gravitatorios extremos.",
         estadoMadurez: "HISTÓRICO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img20.webp",
         fuenteTitulo: "Event Horizon Telescope Collaboration",
         fuenteURL: "https://eventhorizontelescope.org/",
         fechaConsulta: "2026-11-23",
@@ -404,7 +404,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "Durante el descenso supersónico y propulsado, la computadora de vuelo toma fotografías, identifica cráteres o accidentes conocidos y calcula su posición real. Con ello selecciona un punto seguro cercano dentro de la zona permitida.",
         impacto: "Permitió aterrizar en terrenos geológicamente complejos con mayor precisión de seguridad.",
         estadoMadurez: "IMPLEMENTADO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img21.jpg",
         fuenteTitulo: "NASA Mars 2020 Mission Overview",
         fuenteURL: "https://mars.nasa.gov/mars2020/",
         fechaConsulta: "2026-11-23",
@@ -423,7 +423,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "Dos brazos perpendiculares de varios kilómetros usan haces láser reflejados en espejos suspendidos para medir diferencias infinitesimales de longitud. El análisis de señales comparó los datos con plantillas de relatividad general y confirmó el evento GW150914.",
         impacto: "Abrió una nueva ventana observacional sobre eventos astrofísicos compactos y energéticos.",
         estadoMadurez: "HISTÓRICO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img22.jpg",
         fuenteTitulo: "LIGO Scientific Collaboration",
         fuenteURL: "https://www.ligo.org/",
         fechaConsulta: "2026-11-23",
@@ -442,7 +442,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "Al suponer que la energía de la radiación electromagnética se distribuye en cuantos de energía h·f, cada electrón absorbe un cuanto para superar la función trabajo del material. Si la frecuencia es menor que un umbral, no ocurre emisión sin importar la intensidad.",
         impacto: "Fue clave para consolidar la mecánica cuántica y fundamenta sensores ópticos y celdas fotovoltaicas.",
         estadoMadurez: "HISTÓRICO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img22.png",
         fuenteTitulo: "Nobel Prize - The Nobel Prize in Physics 1921",
         fuenteURL: "https://www.nobelprize.org/",
         fechaConsulta: "2026-11-23",
@@ -461,7 +461,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "Fritz Haber demostró la síntesis catalítica en laboratorio y Carl Bosch escaló el reactor a altas presiones y temperaturas con catalizadores metálicos. El amoníaco obtenido sirve como materia prima para fertilizantes nitrogenados y compuestos químicos.",
         impacto: "Transformó la producción agrícola global y la química industrial moderna.",
         estadoMadurez: "IMPLEMENTADO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img23.png",
         fuenteTitulo: "Science History Institute - Haber-Bosch Process",
         fuenteURL: "https://www.sciencehistory.org/",
         fechaConsulta: "2026-11-23",
@@ -480,7 +480,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "El uso de óxidos de metales de transición como cátodo y materiales carbonosos como ánodo permitió almacenar y liberar litio de forma reversible. Esto logró mayor densidad energética y ciclos de vida útiles para dispositivos portátiles.",
         impacto: "Impulsó la electrónica portátil moderna y el almacenamiento energético en movilidad eléctrica.",
         estadoMadurez: "IMPLEMENTADO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img24.jpg",
         fuenteTitulo: "Nobel Prize - Chemistry 2019 Lithium-Ion Batteries",
         fuenteURL: "https://www.nobelprize.org/",
         fechaConsulta: "2026-11-23",
@@ -499,7 +499,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "A partir de datos de difracción de rayos X y reglas de apareamiento de bases (adenina con timina; guanina con citosina), se estableció la estructura helicoidal. La complementariedad de hebras sugiere cómo cada cadena sirve de molde para copiar la información.",
         impacto: "Fundamentó la biología molecular, la genética moderna y las técnicas de secuenciación y diagnóstico.",
         estadoMadurez: "HISTÓRICO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img25.jpg",
         fuenteTitulo: "NIH National Human Genome Research Institute - DNA Double Helix",
         fuenteURL: "https://www.genome.gov/",
         fechaConsulta: "2026-11-23",
@@ -518,7 +518,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "Descubierto a partir de sistemas de defensa bacteriana, el complejo ARN guía-Cas9 reconoce una secuencia objetivo complementaria y produce un corte en el ADN. Luego los mecanismos celulares de reparación permiten introducir cambios o inactivar genes.",
         impacto: "Aceleró la investigación genética, modelos experimentales y terapias génicas en estudios clínicos.",
         estadoMadurez: "INVESTIGACIÓN",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img26.jpg",
         fuenteTitulo: "NIH / PubMed - CRISPR-Cas9 Programmable RNA-Guided Endonuclease",
         fuenteURL: "https://pubmed.ncbi.nlm.nih.gov/",
         fechaConsulta: "2026-11-23",
@@ -537,7 +537,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "Observaciones microscópicas sistemáticas mostraron que la célula es la unidad estructural y funcional básica de los seres vivos. La formulación de división celular consolidó la continuidad biológica entre generaciones celulares.",
         impacto: "Unificó la anatomía, fisiología y patología bajo una base biológica común.",
         estadoMadurez: "HISTÓRICO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img27.jpg",
         fuenteTitulo: "NIH National Library of Medicine - Cell Theory",
         fuenteURL: "https://www.ncbi.nlm.nih.gov/",
         fechaConsulta: "2026-11-23",
@@ -556,7 +556,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "Evidencias de paleomagnetismo oceánico, expansión del fondo marino y distribución de terremotos demostraron que las placas interactúan en bordes divergentes, convergentes y transformantes. Esto explica la formación de montañas, cuencas y actividad sísmica.",
         impacto: "Revolucionó las ciencias de la Tierra y orienta la evaluación de amenazas geológicas y recursos.",
         estadoMadurez: "HISTÓRICO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img28.webp",
         fuenteTitulo: "USGS - Plate Tectonics",
         fuenteURL: "https://www.usgs.gov/",
         fechaConsulta: "2026-11-23",
@@ -575,7 +575,7 @@ const DESCUBRIMIENTOS = [
         explicacion: "Sensores pasivos y activos en satélites meteorológicos y de observación terrestre miden radiación en distintas bandas espectrales. Estos datos alimentan modelos numéricos de pronóstico del tiempo y seguimiento ambiental.",
         impacto: "Ha mejorado el seguimiento meteorológico, alertas de fenómenos extremos y estudios climáticos de largo plazo.",
         estadoMadurez: "IMPLEMENTADO",
-        imagen: "img/arasaka.jpg",
+        imagen: "img/img29.webp",
         fuenteTitulo: "NOAA - Satellite and Information Service",
         fuenteURL: "https://www.nesdis.noaa.gov/",
         fechaConsulta: "2026-11-23",
@@ -600,7 +600,7 @@ const CIENTIFICOS = [
             "Planteamientos fundacionales sobre pruebas de comportamiento inteligente"
         ],
         descubrimientosRelacionados: ["D01"],
-        imagen: "img/arasaka.jpg",
+        imagen: "img/c1.jpg",
         fuenteURL: "https://plato.stanford.edu/entries/turing/"
     },
     {
@@ -617,7 +617,7 @@ const CIENTIFICOS = [
             "Estudios pioneros sobre autómatas celulares y autorreplicación"
         ],
         descubrimientosRelacionados: ["D02"],
-        imagen: "img/arasaka.jpg",
+        imagen: "img/c2.jpg",
         fuenteURL: "https://www.computer.org/"
     },
     {
@@ -634,7 +634,7 @@ const CIENTIFICOS = [
             "Desarrollo de métodos numéricos para computación científica"
         ],
         descubrimientosRelacionados: ["D04"],
-        imagen: "img/arasaka.jpg",
+        imagen: "img/c3.jpg",
         fuenteURL: "https://ieeexplore.ieee.org/"
     },
     {
@@ -651,7 +651,7 @@ const CIENTIFICOS = [
             "Aportes a concurrencia, semáforos y sistemas operativos"
         ],
         descubrimientosRelacionados: ["D06"],
-        imagen: "img/arasaka.jpg",
+        imagen: "img/c4.jpg",
         fuenteURL: "https://link.springer.com/"
     },
     {
@@ -668,7 +668,7 @@ const CIENTIFICOS = [
             "Evaluación experimental estandarizada de sistemas autónomos"
         ],
         descubrimientosRelacionados: ["D11"],
-        imagen: "img/arasaka.jpg",
+        imagen: "img/c5.jpg",
         fuenteURL: "https://www.nist.gov/"
     },
     {
@@ -685,7 +685,7 @@ const CIENTIFICOS = [
             "Algoritmos de calibración y síntesis de imágenes radioastronómicas"
         ],
         descubrimientosRelacionados: ["D20"],
-        imagen: "img/arasaka.jpg",
+        imagen: "img/c6.jpg",
         fuenteURL: "https://eventhorizontelescope.org/"
     },
     {
@@ -702,7 +702,7 @@ const CIENTIFICOS = [
             "Aportes a mecánica estadística y movimiento browniano"
         ],
         descubrimientosRelacionados: ["D23"],
-        imagen: "img/arasaka.jpg",
+        imagen: "img/c7.jpg",
         fuenteURL: "https://www.nobelprize.org/"
     },
     {
@@ -719,7 +719,7 @@ const CIENTIFICOS = [
             "Catálogos de fusiones de objetos compactos en astronomía gravitacional"
         ],
         descubrimientosRelacionados: ["D22"],
-        imagen: "img/arasaka.jpg",
+        imagen: "img/c8.jpg",
         fuenteURL: "https://www.ligo.org/"
     },
     {
@@ -736,7 +736,7 @@ const CIENTIFICOS = [
             "Impulso a baterías recargables de alta densidad energética"
         ],
         descubrimientosRelacionados: ["D25"],
-        imagen: "img/arasaka.jpg",
+        imagen: "img/c9.jpg",
         fuenteURL: "https://www.nobelprize.org/"
     },
     {
@@ -753,7 +753,7 @@ const CIENTIFICOS = [
             "Estudios cristalográficos sobre virus de plantas como el mosaico del tabaco"
         ],
         descubrimientosRelacionados: ["D26"],
-        imagen: "img/arasaka.jpg",
+        imagen: "img/c10.jpg",
         fuenteURL: "https://www.genome.gov/"
     },
     {
@@ -770,7 +770,7 @@ const CIENTIFICOS = [
             "Impulso a técnicas modernas de edición genómica"
         ],
         descubrimientosRelacionados: ["D27"],
-        imagen: "img/arasaka.jpg",
+        imagen: "img/c11.jpg",
         fuenteURL: "https://pubmed.ncbi.nlm.nih.gov/"
     },
     {
@@ -787,7 +787,7 @@ const CIENTIFICOS = [
             "Contribuciones a la meteorología y estudios polares"
         ],
         descubrimientosRelacionados: ["D29"],
-        imagen: "img/arasaka.jpg",
+        imagen: "img/c12.jpg",
         fuenteURL: "https://www.usgs.gov/"
     }
 ];
