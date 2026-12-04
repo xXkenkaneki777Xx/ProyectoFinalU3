@@ -325,3 +325,10 @@ function borrarMiBitacora() {
     renderizarNotasBitacora();
     aplicarFiltrosBiblioteca();
 }
+
+function inicializarBitacora() {
+    cargarBitacora();                  // 1. leer localStorage
+    poblarSelectDescubrimientosNota(); // 2. llenar el select
+    renderizarFavoritosBitacora();     // 3. pintar favoritos
+    renderizarNotasBitacora();         // 4. pintar notas
+}

@@ -272,7 +272,7 @@
                     <button type="button" class="boton boton-secundario" onclick="resetAuto()">Restablecer</button>
                 </div>
             </article>
-            
+
         </div>
     </section>
 
@@ -414,6 +414,13 @@
             enlace.addEventListener('click', () => {
                 check.checked = false;
             });
+        });
+
+        document.addEventListener("DOMContentLoaded", function () {
+            cargarBitacora();
+            poblarSelectDescubrimientosNota();
+            renderizarFavoritosBitacora();
+            renderizarNotasBitacora();
         });
     </script>
 </body>
